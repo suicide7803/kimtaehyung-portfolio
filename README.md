@@ -5,4 +5,5 @@
 - 데이터 출처: PlayDB 프로필(ManNo 6372) 전수 수집 + 언론 보도·KOPIS 흥행 데이터 교차검증
 - 포스터 저작권은 각 제작사에 있으며, 이 사이트는 포트폴리오 목적의 아카이브입니다.
 
-`index.html` — 전체 작품 목록 · `work.html` — 작품별 상세 (시즌·캐스트·수상)
+`index.html` — 메인(3D 버전) · `clindex.html` — 클래식 버전 · `work.html`/`3dwork.html` — 작품별 상세 (시즌·캐스트·수상)
+`3dindex.html` — 예전 주소용 리다이렉트(→ `/`)

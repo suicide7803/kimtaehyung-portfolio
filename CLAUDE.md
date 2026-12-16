@@ -12,10 +12,12 @@ Two parallel design variants exist side-by-side:
 
 | Page | Standard version | 3D / premium version |
 |------|-----------------|----------------------|
-| Home (작품 목록) | `index.html` | `3dindex.html` |
+| Home (작품 목록) | `clindex.html` | `index.html` (메인, 도메인 기본 페이지) |
 | Show detail (작품 상세) | `work.html` | `3dwork.html` |
 | Database browser | `db.html` | `3ddb.html` |
 | About | `about.html` | `3dabout.html` |
+
+`3dindex.html` — redirect stub to `/` (the 3D home moved to `index.html` on 2026-12-16; kept so old links work).
 
 `voice-studio.html` — standalone recording quality analysis tool, light theme, unrelated to the main design system.
 
